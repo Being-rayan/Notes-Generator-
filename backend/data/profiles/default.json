@@ -1,0 +1,32 @@
+{
+  "name": "default",
+  "createdAt": "2026-03-24T09:15:04.141Z",
+  "sourceSampleCount": 7,
+  "paper": {
+    "width": 595.28,
+    "height": 841.89
+  },
+  "layout": {
+    "columns": 2,
+    "marginTop": 26,
+    "marginBottom": 24,
+    "marginLeft": 20,
+    "marginRight": 28,
+    "columnGap": 24,
+    "bulletIndent": 12
+  },
+  "typography": {
+    "bodyFont": "Times New Roman",
+    "bodySize": 9,
+    "lineGap": 1.8,
+    "paragraphGap": 5,
+    "titleSize": 14,
+    "headingSize": 12,
+    "subheadingSize": 10.4,
+    "bulletGap": 2
+  },
+  "heuristics": {
+    "shortHeadingMaxWords": 10,
+    "paragraphBreakMultiplier": 1.65
+  }
+}
